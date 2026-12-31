@@ -1,9 +1,9 @@
 <div align="center">
 
 <a href="https://abhinit-kumar.vercel.app"><img src="./assets/v2-hero.svg" width="100%" alt="Abhinit Kumar. I build apps, bots, and web solutions."/></a>
-<img src="./assets/v2-about.svg" width="100%" alt="About Abhinit"/>
+<img src="./assets/v3-about.svg" width="100%" alt="About Abhinit"/>
 <img src="./assets/v2-stack.svg" width="100%" alt="Blender, Python, JavaScript, Node.js, Flutter, Kotlin, React, Next.js, Supabase, SQLite, Docker, Git"/>
-<img src="./assets/v2-work.svg" width="100%" alt="Selected work: Xentara, Xstream, Mino Chat, Omnicore"/>
+<img src="./assets/v3-work.svg" width="100%" alt="Selected work: Xentara, Xstream, Mino Chat, Omnicore, Zen Tree"/>
 
 </div>
 
