@@ -1,13 +1,9 @@
 <div align="center">
 
-<a href="https://abhinit-kumar.vercel.app"><img src="./assets/hero.svg" width="100%" alt="Abhinit Kumar. I build apps, bots, and web solutions."/></a>
-<img src="./assets/about.svg" width="100%" alt="About Abhinit"/>
-<img src="./assets/stack.svg" width="100%" alt="Blender, Python, JavaScript, Node.js, Flutter, Kotlin, React, Next.js, Supabase, SQLite, Docker, Git"/>
-<img src="./assets/t-work.svg" width="100%" alt="Selected work"/>
-<img src="./assets/w1.svg" width="100%" alt="Xentara: Discord bots, dashboards and automation"/>
-<img src="./assets/w2.svg" width="100%" alt="Xstream: privacy-first streaming"/>
-<img src="./assets/w3.svg" width="100%" alt="Mino Chat: chat that works offline"/>
-<img src="./assets/w4.svg" width="100%" alt="Omnicore: ad-free Android file manager"/>
+<a href="https://abhinit-kumar.vercel.app"><img src="./assets/v2-hero.svg" width="100%" alt="Abhinit Kumar. I build apps, bots, and web solutions."/></a>
+<img src="./assets/v2-about.svg" width="100%" alt="About Abhinit"/>
+<img src="./assets/v2-stack.svg" width="100%" alt="Blender, Python, JavaScript, Node.js, Flutter, Kotlin, React, Next.js, Supabase, SQLite, Docker, Git"/>
+<img src="./assets/v2-work.svg" width="100%" alt="Selected work: Xentara, Xstream, Mino Chat, Omnicore"/>
 
 </div>
 
@@ -30,19 +26,20 @@
 
 <div align="center">
 
-<img src="./assets/t-stats.svg" width="100%" alt="On GitHub"/>
+<img src="./assets/v2-stats.svg" width="100%" alt="On GitHub"/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=ShadowByte01&show_icons=true&include_all_commits=true&bg_color=000000&title_color=00e0ee&icon_color=ff3b2f&text_color=ffffff&hide_border=true" width="49%" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com/?user=ShadowByte01&hide_border=true&background=000000&ring=ff3b2f&fire=ff3b2f&currStreakLabel=00e0ee&sideLabels=ffffff&currStreakNum=ffffff&sideNums=00e0ee&dates=aaaaaa" width="49%" alt="Commit streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowByte01&bg_color=000000&color=ffffff&line=ff3b2f&point=00e0ee&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://github-stats-extended.vercel.app/api?username=ShadowByte01&show_icons=true&include_all_commits=true&bg_color=0d0d0d&title_color=00e0ee&icon_color=ff2d1f&text_color=ffffff&ring_color=ff2d1f&border_color=333333&border_radius=18&card_width=420" height="180" alt="GitHub stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShadowByte01&layout=compact&bg_color=0d0d0d&title_color=00e0ee&text_color=ffffff&border_color=333333&border_radius=18" height="180" alt="Top languages"/>
 
-<img src="./assets/t-contact.svg" width="100%" alt="Say hello"/>
+<img src="https://streak-stats.demolab.com/?user=ShadowByte01&background=0d0d0d&border=333333&border_radius=18&stroke=333333&ring=ff2d1f&fire=ff2d1f&currStreakLabel=00e0ee&sideLabels=ffffff&currStreakNum=ffffff&sideNums=00e0ee&dates=aaaaaa" width="70%" alt="Commit streak"/>
 
-<a href="https://abhinit-kumar.vercel.app"><img src="./assets/b-portfolio.svg" height="40" alt="portfolio"/></a>
-<a href="https://discord.gg/KJGKmk2cR7"><img src="./assets/b-discord.svg" height="40" alt="discord"/></a>
-<a href="https://instagram.com/_.losttweeds.exe"><img src="./assets/b-instagram.svg" height="40" alt="instagram"/></a>
-<a href="https://x.com/ShadowByte01"><img src="./assets/b-x.svg" height="40" alt="x"/></a>
-<a href="mailto:devilkiller4279@gmail.com"><img src="./assets/b-email.svg" height="40" alt="email"/></a>
+<img src="./assets/v2-hello.svg" width="100%" alt="Say hello"/>
+
+<a href="https://abhinit-kumar.vercel.app"><img src="./assets/v2-portfolio.svg" height="44" alt="portfolio"/></a>
+<a href="https://discord.gg/KJGKmk2cR7"><img src="./assets/v2-discord.svg" height="44" alt="discord"/></a>
+<a href="https://instagram.com/_.losttweeds.exe"><img src="./assets/v2-instagram.svg" height="44" alt="instagram"/></a>
+<a href="https://x.com/ShadowByte01"><img src="./assets/v2-x.svg" height="44" alt="x"/></a>
+<a href="mailto:devilkiller4279@gmail.com"><img src="./assets/v2-email.svg" height="44" alt="email"/></a>
 
 <br/>
 
